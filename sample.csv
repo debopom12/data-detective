@@ -1,0 +1,15 @@
+product,region,units,revenue,customer_rating
+Notebook,North,12,240,4.5
+Pen,East,8,80,4.2
+Notebook,West,10,200,4.1
+Marker,North,16,320,4.7
+Pen,South,5,50,
+Notebook,East,14,280,4.8
+Marker,West,11,220,4.2
+Pen,South,5,50,
+Notebook,North,13,260,4.6
+Marker,East,15,300,4.7
+Pen,West,7,70,4.0
+Notebook,South,12,240,4.5
+Marker,North,100,2000,4.9
+Pen,,9,90,4.3

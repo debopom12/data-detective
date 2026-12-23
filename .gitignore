@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+
+.env*
+!.env.example
+node_modules/
+.next/
+.vercel/
+.clerk/
+*.sqlite*
+*.db
+*.db-*
+*.pem
+*.key
+*.log
